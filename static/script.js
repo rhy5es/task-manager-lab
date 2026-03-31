@@ -12,7 +12,10 @@ function loadTasks() {
 					li.innerHTML = "<s>" + task.text + "</s>";
 				} else {
 					li.innerHTML =
-						task.text + "<button onclick=console.log({task.id})>Done</button>";
+						task.text +
+						"<button onclick=completeTask(" +
+						task.id +
+						")>Done</button>";
 				}
 
 				list.appendChild(li);

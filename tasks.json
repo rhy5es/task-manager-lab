@@ -1,1 +1,12 @@
-[{ "id": "1", "text": "Finish reading assignment", "done": false }]
+[
+  {
+    "id": "1",
+    "text": "Finish reading assignment",
+    "done": true
+  },
+  {
+    "id": "ba1beaa6-89da-4386-a43d-a291ba02e660",
+    "text": "adfa",
+    "done": false
+  }
+]

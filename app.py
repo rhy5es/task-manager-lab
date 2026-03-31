@@ -43,7 +43,7 @@ def complete_task(task_id):
 
     for task in tasks:
         if task["id"] == task_id:
-            task["done"] = True   # BUG: comparison instead of assignment
+            task["done"] = True
 
     save_tasks(tasks)
     return jsonify({"status": "updated"})
