@@ -18,7 +18,7 @@ def save_tasks(tasks):
 def home():
     return render_template("index.html")
 
-@app.route("/tasks", methods=["GET"])  # BUG: frontend expects /tasks
+@app.route("/tasks", methods=["GET"]) 
 def get_tasks():
     return jsonify(load_tasks())
 

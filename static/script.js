@@ -6,14 +6,13 @@ function loadTasks() {
 			list.innerHTML = "";
 
 			tasks.forEach((task) => {
-				// BUG: should be forEach
 				let li = document.createElement("li");
 
 				if (task.done) {
 					li.innerHTML = "<s>" + task.text + "</s>";
 				} else {
 					li.innerHTML =
-						task.text + <button onclick="completeTask({task.id})">Done</button>; // BUG: id should be quoted
+						task.text + "<button onclick=console.log({task.id})>Done</button>";
 				}
 
 				list.appendChild(li);
@@ -39,9 +38,12 @@ function addTask() {
 }
 
 function completeTask(id) {
+	console.log("x");
 	fetch("/tasks/" + id, {
 		method: "PUT",
+		done: true,
 	}).then(() => loadTasks());
+	console.log("y");
 }
 
 loadTasks();
